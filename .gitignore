@@ -1,0 +1,17 @@
+# data, results and weights never belong in the repository
+data/
+outputs/
+weights/
+*.pt
+*.pth
+*.nrrd
+*.nii
+*.nii.gz
+*.dcm
+*.npz
+*.pkl
+*.csv
+*.xlsx
+__pycache__/
+*.pyc
+.DS_Store

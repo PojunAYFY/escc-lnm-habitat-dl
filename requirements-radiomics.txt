@@ -1,0 +1,9 @@
+# Step 1 (habitat generation and radiomic features). Python 3.11.
+numpy==2.3.5
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.8.0
+SimpleITK==2.5.5
+PyWavelets==1.8.0
+pyradiomics==3.0.1
+threadpoolctl==3.6.0
